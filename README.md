@@ -1,31 +1,53 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-koyu.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/banner-acik.svg">
-  <img alt="tarus — Açık Kaynak Masaüstü Araçları ve Yazılım Ekosistemi" src="assets/banner-koyu.svg" width="100%">
+  <img alt="tarus — mimarlık ofisi ve yazılım atölyesi" src="assets/banner-koyu.svg" width="100%">
 </picture>
 
 <p align="center">
   <a href="https://tarus.tr"><img alt="tarus.tr" src="https://img.shields.io/badge/tarus.tr-c8b89a?style=flat-square&labelColor=0c0b0a"></a>
-  <img alt="Açık Kaynak" src="https://img.shields.io/badge/a%C3%A7%C4%B1k%20kaynak-MIT%20%C2%B7%20GPL--3.0-c8b89a?style=flat-square&labelColor=0c0b0a">
+  <img alt="Açık Kaynak" src="https://img.shields.io/badge/a%C3%A7%C4%B1k%20kaynak-MIT%20%C2%B7%20LGPL%20%C2%B7%20GPL-c8b89a?style=flat-square&labelColor=0c0b0a">
   <img alt="Web · macOS · Windows · iOS · Android" src="https://img.shields.io/badge/web%20%C2%B7%20macOS%20%C2%B7%20Windows%20%C2%B7%20iOS%20%C2%B7%20Android-c8b89a?style=flat-square&labelColor=0c0b0a">
 </p>
 
 Günlük masaüstü iş akışları, tasarım ve üretim için sade, hızlı ve mahremiyet odaklı yazılımlar geliştiriyoruz. Masaüstü yardımcı araçlarımızın tamamını açık kaynak olarak paylaşıyoruz.
 
-### ◢ Açık Kaynak Projelerimiz
+### ◢ Açık kaynak araçlarımız
 
-| Proje | Açıklama | Platform |
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/araclar-koyu.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/araclar-acik.svg">
+  <img alt="tarus masaüstü araçları: tShot, tIDM, tRar, tSes, tMonitor, tBatarya, tHub, tKit, Parla, Sesle, tPDF" src="assets/araclar-koyu.svg" width="100%">
+</picture>
+
+Hepsini tek yerden kurmak ve güncellemek için [**tHub**](https://github.com/tarusatolye/tHub/releases/latest).
+
+#### Dosya ve belge
+
+| Araç | Ne yapar | Platform |
 |---|---|---|
-| [**tKit**](https://github.com/tarusatolye/tKit) | %100 yerel dosya dönüştürme, PDF, görsel, çizim, ses (Whisper), video, çeviri (OPUS-MT), veri ve güvenlik araçları | macOS · Windows · Mobil |
-| [**tMonitor**](https://github.com/tarusatolye/tMonitor) | Donanımsal DDC/CI, WMI ve Gamma ekran parlaklık, kontrast, renk sıcaklığı, giriş kaynağı ve kısayol yöneticisi | macOS · Windows |
-| [**tSes**](https://github.com/tarusatolye/tSes) | Sistem/uygulama bazlı ses mikseri, çıkış/giriş cihazı seçimi, tepsi kaydırma ve 10-bant ekolayzır | macOS · Windows · Linux |
-| [**tBatarya**](https://github.com/tarusatolye/tBatarya) | Dahili pil, Bluetooth cihazlar ve Logitech HID++ çevre birimleri için pil takipçisi | macOS · Windows |
-| [**tShot**](https://github.com/tarusatolye/tShot) | Bölge/pencere/tam ekran görüntüsü yakalama, işaretleme, geçmiş ve hızlı pano kopyalama | macOS · Windows |
-| [**tIDM**](https://github.com/tarusatolye/tIDM) | Çoklu bağlantılı indirme yöneticisi ve tarayıcı eklentisi | macOS · Windows |
-| [**tRar**](https://github.com/tarusatolye/tRar) | RAR, ZIP, 7z ve TAR arşivlerini açma ve oluşturma aracı | macOS · Windows |
-| [**tHub**](https://github.com/tarusatolye/tHub) | Tarus masaüstü araçları için tek merkezden kurulum ve güncelleme aracı | Windows |
-| [**pdf-editor**](https://github.com/tarusatolye/pdf-editor) | Masaüstü PDF görüntüleme ve düzenleme uygulaması | macOS · Windows |
-| [**not-mobil**](https://github.com/tarusatolye/not-mobil) | El yazısı not ve eskiz uygulaması ([Saber](https://github.com/saber-notes/saber) tabanlı, GPL-3.0) | iOS · Android |
+| [**tPDF**](https://github.com/tarusatolye/pdf-editor) | Büyük CAD/BIM paftaları için PDF görüntüleme, karşılaştırma, ölçüm ve düzenleme | macOS · Windows |
+| [**tKit**](https://github.com/tarusatolye/tKit) | Dönüştürme, PDF, görsel, ses, video, metin ve güvenlik araçları; her şey cihazda | macOS · Windows |
+| [**tRar**](https://github.com/tarusatolye/tRar) | RAR, ZIP, 7z ve TAR arşivlerini açar ve oluşturur | macOS · Windows |
+| [**tIDM**](https://github.com/tarusatolye/tIDM) | Çok bağlantılı indirme ve tarayıcı eklentisi | macOS · Windows |
+
+#### Ekran, ses ve cihaz
+
+| Araç | Ne yapar | Platform |
+|---|---|---|
+| [**tShot**](https://github.com/tarusatolye/tShot) | Ekran alıntısı, işaretleme ve panoya kopyalama | macOS · Windows |
+| [**tMonitor**](https://github.com/tarusatolye/tMonitor) | Parlaklık, kontrast, renk sıcaklığı ve giriş kaynağı | macOS · Windows |
+| [**Parla**](https://github.com/tarusatolye/parla) | Windows için yerel ekran parlaklığı ve giriş kaynağı denetimi | Windows |
+| [**tSes**](https://github.com/tarusatolye/tSes) | Ses düzeyi, çıkış cihazı, uygulama mikseri ve ekolayzır | macOS · Windows |
+| [**Sesle**](https://github.com/tarusatolye/sesle) | Windows için yerel ses mikseri ve 10 bantlı ekolayzır | Windows |
+| [**tBatarya**](https://github.com/tarusatolye/tBatarya) | Bluetooth ve Logitech çevre birimlerinin pil durumu | macOS · Windows |
+
+#### Merkez ve mobil
+
+| Araç | Ne yapar | Platform |
+|---|---|---|
+| [**tHub**](https://github.com/tarusatolye/tHub) | Masaüstü araçlarını kurar, günceller ve başlatır | Windows |
+| [**not-mobil**](https://github.com/tarusatolye/not-mobil) | El yazısı not ve eskiz ([Saber](https://github.com/saber-notes/saber) tabanlı, GPL-3.0) | iOS · Android |
 
 ---
 
