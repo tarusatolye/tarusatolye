@@ -17,7 +17,7 @@ Günlük masaüstü iş akışları, tasarım ve üretim için sade, hızlı ve 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/araclar-koyu.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/araclar-acik.svg">
-  <img alt="tarus masaüstü araçları: tShot, tIDM, tRar, tSes, tMonitor, tBatarya, tHub, tKit, Parla, Sesle, tPDF" src="assets/araclar-koyu.svg" width="100%">
+  <img alt="tarus masaüstü araçları: tShot, tIDM, tRar, tSes, tMonitor, tBatarya, tHub, tKit, tAra, Parla, Sesle, tPDF" src="assets/araclar-koyu.svg" width="100%">
 </picture>
 
 Hepsini tek yerden kurmak ve güncellemek için [**tHub**](https://github.com/tarusatolye/tHub/releases/latest).
@@ -30,6 +30,7 @@ Hepsini tek yerden kurmak ve güncellemek için [**tHub**](https://github.com/ta
 | [**tKit**](https://github.com/tarusatolye/tKit) | Dönüştürme, PDF, görsel, ses, video, metin ve güvenlik araçları; her şey cihazda | macOS · Windows |
 | [**tRar**](https://github.com/tarusatolye/tRar) | RAR, ZIP, 7z ve TAR arşivlerini açar ve oluşturur | macOS · Windows |
 | [**tIDM**](https://github.com/tarusatolye/tIDM) | Çok bağlantılı indirme ve tarayıcı eklentisi | macOS · Windows |
+| [**tAra**](https://github.com/tarusatolye/tAra) | Dosya ve klasör adlarını indeksleyip anında arar; Everything alternatifi | macOS · Windows |
 
 #### Ekran, ses ve cihaz
 
