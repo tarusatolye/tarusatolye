@@ -42,6 +42,7 @@ Hepsini tek yerden kurmak ve güncellemek için [**tHub**](https://github.com/ta
 | [**tSes**](https://github.com/tarusatolye/tSes) | Ses düzeyi, çıkış cihazı, uygulama mikseri ve ekolayzır | macOS · Windows |
 | [**Sesle**](https://github.com/tarusatolye/sesle) | Windows için yerel ses mikseri ve 10 bantlı ekolayzır | Windows |
 | [**tBatarya**](https://github.com/tarusatolye/tBatarya) | Bluetooth ve Logitech çevre birimlerinin pil durumu | macOS · Windows |
+| [**tPort**](https://github.com/tarusatolye/tPort) | Açık portlar ve geliştirme sunucuları: aç, durdur, yeniden başlat | Windows |
 
 #### Merkez ve mobil
 
